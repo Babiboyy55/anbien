@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo.jpg') }}" alt="Công ty An Biên" {{ $attributes }}>
